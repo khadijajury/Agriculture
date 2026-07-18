@@ -1,0 +1,19 @@
+body {
+            background: linear-gradient(135deg, #ff6f61, #d6a4a4);
+          
+        }
+  .contact-section {
+            padding: 4rem 0;
+        }
+        .contact-map {
+            height: 400px;
+            width: 100%;
+            border: none;
+        }
+        .form-feedback {
+            color: #dc3545;
+            margin-top: 0.5rem;
+        }
+        .form-success {
+            color: #28a745;
+        }
